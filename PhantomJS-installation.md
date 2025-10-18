@@ -13,7 +13,7 @@ For [this reason](https://github.com/maaaaz/webscreenshot/wiki/FAQ#ssltls-errors
 3. Make a symlink to the phantomjs binary in your `/usr/local/bin` directory  
     ``$ ln -s /opt/phantomjs-2.1.1-linux-x86_64/bin/phantomjs /usr/local/bin/phantomjs``  
 
-4. Execute the binary with the `-v` option to check that everything works (cf. https://github.com/ariya/phantomjs/issues/15449)
+4. Execute the binary with the `-v` option to check that everything works (cf. https://github.com/ariya/phantomjs/issues/15449)  
     ``$ OPENSSL_CONF=/etc/ssl phantomjs -v``  
     ``2.1.1``  
 
