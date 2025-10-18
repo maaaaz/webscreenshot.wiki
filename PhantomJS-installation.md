@@ -1,13 +1,8 @@
 For [this reason](https://github.com/maaaaz/webscreenshot/wiki/FAQ#ssltls-errors-in-old-phantomjs), ensure to install a version > 2
 
-### Linux (Debian, Ubuntu, Kali and [distributions providing a native package](https://pkgs.org/search/?q=phantomjs))
-1. `apt-get update && apt-get install phantomjs` (replace `apt-get` by your distribution package manager)
-
 ### Linux (other distributions)
-0. First, install [some dependencies](https://www.vultr.com/docs/how-to-install-phantomjs-on-ubuntu-16-04)
-
 1. Get the latest phantomjs program. The current version was 2.1.1 at the time of writing this tutorial.  
-    ``http://phantomjs.org/download.html``  
+    ``https://phantomjs.org/download.html``  
     ``https://bitbucket.org/ariya/phantomjs/downloads``  
 
 2. Download it on your system (choose 32 or 64bits) and untar it wherever you want, let's say `/opt`  
@@ -18,8 +13,8 @@ For [this reason](https://github.com/maaaaz/webscreenshot/wiki/FAQ#ssltls-errors
 3. Make a symlink to the phantomjs binary in your `/usr/local/bin` directory  
     ``$ ln -s /opt/phantomjs-2.1.1-linux-x86_64/bin/phantomjs /usr/local/bin/phantomjs``  
 
-4. Execute the binary with the `-v` option to check that everything works  
-    ``$ phantomjs -v``  
+4. Execute the binary with the `-v` option to check that everything works (cf. https://github.com/ariya/phantomjs/issues/15449)
+    ``$ OPENSSL_CONF=/etc/ssl phantomjs -v``  
     ``2.1.1``  
 
 ### Windows
